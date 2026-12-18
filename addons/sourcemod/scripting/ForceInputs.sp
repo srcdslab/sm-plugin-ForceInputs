@@ -19,7 +19,7 @@ public Plugin myinfo =
 	name 			= "ForceInput",
 	author 			= "zaCade, BotoX, PŠΣ™ Shufen, koen",
 	description 	= "Allows admins to fire inputs on entities",
-	version 		= "2.2.5",
+	version 		= "2.2.6",
 	url 			= "https://github.com/srcdslab/sm-plugin-ForceInputs"
 };
 
